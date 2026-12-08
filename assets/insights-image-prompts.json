@@ -1,0 +1,21 @@
+{
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "file": "public/img/insights/finance.webp",
+      "prompt": "Wide editorial architectural photograph for a SAP consulting insights card: contemporary commercial office towers in India, glass facades with crisp blue reflections, landscaped foreground, subtle warm morning light, human scale, refined corporate photography, navy and natural sky blue, realistic materials. Landscape 3:2 composition, no text, no logos, no charts, no watermarks. Subject: smarter finance for real estate."
+    },
+    {
+      "file": "public/img/insights/growth.webp",
+      "prompt": "Wide editorial conceptual photograph for a sustainability story on a consulting website: close view of a young healthy tree sapling rooted in rich dark soil, soft garden greenery and daylight bokeh, fresh natural leaves, quiet optimistic feeling, elegant photographic realism, landscape 3:2 framing. No people, no text, no logos, no watermark. Illustrative visual, not a documentary company event."
+    },
+    {
+      "file": "public/img/insights/automation.webp",
+      "prompt": "Wide high quality editorial 3D illustration for a SAP consulting article about workflow automation: three precise frosted glass process modules connected by one flowing cobalt blue path, small document and approval check symbols integrated into the modules, elegant isometric perspective, architectural composition, pale blue background, tactile glass and matte white, restrained navy and cobalt accents, studio daylight, refined and simple, landscape 3:2, no text, no letters, no logos, no robots, no watermarks."
+    },
+    {
+      "file": "public/img/insights/innovation.webp",
+      "prompt": "Wide editorial conceptual photograph for an Indian consulting company story about Independence Day and innovation: a contemporary Indian office building facade with an Indian flag flying clearly in the foreground, warm morning sunlight, clean architecture, understated composition, realistic natural photography, landscape 3:2, no text, no logos, no watermarks, no people. Accurate Indian tricolour with the Ashoka Chakra."
+    }
+  ]
+}

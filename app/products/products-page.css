@@ -1,0 +1,52 @@
+/* The hero and Velo wordmark set the typography for the product overview. */
+.products-page {
+  --products-heading: var(--color-heading);
+  --products-copy: var(--color-copy);
+  --products-link: var(--color-brand);
+  --site-muted: var(--products-copy);
+  font-family: var(--font-display);
+  color: var(--products-copy);
+}
+
+.products-page :is(.products-banner-copy h1, .section-title, .velo-campaign-copy h3) {
+  font-family: var(--font-display);
+  color: var(--products-heading);
+  letter-spacing: -.045em;
+}
+
+.products-page .section-title { font-weight: 700; }
+.products-page .velo-campaign-copy h3 { font-weight: 650; }
+.products-page .velo-logo { color: var(--products-heading); }
+
+.products-page :is(.products-banner-description, .velo-campaign-heading > p, .velo-campaign-copy > p:last-of-type, .product-dashboard-preview figcaption) {
+  color: var(--products-copy);
+}
+
+.products-page :is(.editorial-copy > p:not(.section-eyebrow), .velo-campaign-heading > p, .velo-campaign-copy > p:last-of-type) {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.products-page :is(.products-banner-label, .editorial-copy > .section-eyebrow, .velo-campaign-label) {
+  color: var(--products-copy);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+
+.products-page :is(.products-banner-text-link, .product-dashboard-preview figcaption button) {
+  color: var(--products-link);
+}
+
+.products-page :is(.button-primary, .button-secondary) {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+}
+.products-page .button-secondary { color: var(--products-heading); }
+
+/* Keep the same type hierarchy in the reversed, photographic closing section. */
+.products-page .site-cta .section-title { color: #fff; }
+.products-page .site-cta .section-eyebrow,
+.products-page .site-cta-content > div > p:last-child { color: #e8edf3; }

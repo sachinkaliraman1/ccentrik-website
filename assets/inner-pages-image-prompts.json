@@ -1,0 +1,15 @@
+{
+  "mode": "Built-in image_gen",
+  "note": "AI-generated editorial illustrations; these do not depict actual Ccentrik staff, offices or client sites.",
+  "prompt": "Use case: photorealistic-natural. Create one high resolution editorial photography contact sheet for an Indian enterprise SAP consultancy website, arranged as a precise 2 columns by 2 rows grid, each quadrant a separate wide landscape photograph with no margins or gutters. Top left: candid Indian technology consultants collaborating around a laptop in a sunlit contemporary Noida office, natural expressions, navy and light blue clothing, not posing. Top right: clean modern manufacturing facility with production machinery and a technician, realistic industrial details. Bottom left: colleagues planting a small tree outdoors, close view of hands and soil, natural greenery. Bottom right: contemporary glass office architecture in Noida with blue sky, human scale and greenery. Consistent restrained blue and natural palette, daylight, realistic documentary quality, no text, no logos, no watermark, no illustrated overlays. Four distinct photographs, precise equal quadrants suitable for cropping into four website assets.",
+  "assets": [
+    "/img/pages/team.webp",
+    "/img/pages/manufacturing.webp",
+    "/img/pages/planet.webp",
+    "/img/pages/architecture.webp",
+    "/img/pages/retail.webp",
+    "/img/pages/energy.webp",
+    "/img/pages/agriculture.webp"
+  ],
+  "industryPrompt": "Use case photorealistic-natural. Editorial photography contact sheet with 3 equal columns and one row, no margins or borders. Each column a separate landscape photograph. Left: contemporary Indian retail distribution warehouse, shelves and parcels, staff member scanning inventory. Middle: solar farm and wind turbines under natural daylight, realistic energy infrastructure. Right: agricultural crop rows with an industrial food processing facility in the distance, natural green landscape. Consistent restrained corporate editorial photography, authentic texture, natural blue sky, realistic daylight, no text no logos no watermark. Exact equal thirds for cropping into website industry photos."
+}

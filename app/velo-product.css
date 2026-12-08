@@ -1,0 +1,64 @@
+.velo-detail { background: #fff; color: var(--color-heading); }
+.velo-detail-hero { padding: 144px 0 0; }
+.velo-back-link { display: inline-flex; align-items: center; gap: 10px; color: var(--color-copy); font-size: 12px; min-height: 32px; }
+.velo-back-link:hover, .velo-detail-text-link:hover { color: #0a6cd8; }
+.velo-detail-hero-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(32px, 5vw, 72px); align-items: center; padding: 40px 0 48px; }
+.velo-detail-hero-grid > * { min-width: 0; }
+.velo-detail-intro > .velo-logo { font-size: 38px; }
+.velo-detail-category { margin-top: 16px; font-size: 12px; color: var(--color-copy); }
+.velo-detail h1 { margin: 28px 0 20px; font-family: var(--font-display); font-size: clamp(40px, 4.6vw, 64px); font-weight: 750; letter-spacing: -.055em; line-height: 1.12; }
+.velo-detail-intro > p:last-of-type { max-width: 420px; color: var(--color-copy); font-size: 15px; line-height: 1.9; }
+.velo-detail-text-link { color: var(--color-brand); font-weight: 600; display: inline-flex; align-items: center; gap: 14px; font-size: 13px; min-height: 44px; }
+.velo-detail-audience { padding: 22px 0; border-top: 1px solid #e3e9ef; color: var(--color-copy); font-size: 12px; }
+.velo-detail-section { padding: 88px 0; scroll-margin-top: 100px; }
+.velo-detail-content-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(36px, 7vw, 100px); }
+.velo-detail h2 { font-family: var(--font-display); font-size: clamp(28px, 3vw, 40px); font-weight: 700; letter-spacing: -.045em; line-height: 1.25; }
+.velo-detail-section-intro > p { max-width: 330px; margin-top: 20px; font-size: 14px; line-height: 1.9; color: var(--color-copy); }
+.product-detail-workflow-section .velo-detail-content-grid { grid-template-columns: .65fr 1.35fr; gap: clamp(32px, 5vw, 64px); }
+.velo-detail-workflow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; list-style: none; padding: 0; margin: 0; }
+.velo-detail-workflow > li { display: grid; grid-template-columns: 20px 1fr; align-content: start; gap: 12px; padding: 20px 0 0; border-top: 1px solid #e3e9ef; }
+.velo-detail-workflow > li:nth-child(-n+2) { padding-top: 0; border-top: 0; }
+.velo-detail-workflow > li:last-child { padding-bottom: 0; }
+.velo-detail-step { padding-top: 2px; font-size: 12px; color: var(--color-copy); }
+.velo-detail-step-label { font-size: 11px; color: var(--color-copy); }
+.velo-detail-workflow h3 { margin: 10px 0; font-family: var(--font-display); font-size: 20px; font-weight: 650; letter-spacing: -.025em; line-height: 1.4; }
+.velo-detail-workflow li > div > p:last-child { max-width: 475px; color: var(--color-copy); font-size: 14px; line-height: 1.85; }
+.velo-detail-overview { background: #f6f8fb; }
+.velo-detail-facts { margin: 0; }
+.velo-detail-facts > div { padding: 22px 0; border-bottom: 1px solid #dfe6ee; }
+.velo-detail-facts > div:first-child { padding-top: 0; }
+.velo-detail-facts > div:last-child { padding-bottom: 0; border-bottom: 0; }
+.velo-detail-facts dt { font-size: 17px; font-weight: 500; }
+.velo-detail-facts dd { margin: 10px 0 0; color: var(--color-copy); font-size: 14px; line-height: 1.85; max-width: 460px; }
+.velo-detail-contact { padding: 76px 0; }
+.velo-detail-contact > div { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+.velo-detail-contact p { margin-top: 16px; color: var(--color-copy); font-size: 14px; line-height: 1.8; }
+.velo-detail-contact .button-primary { flex-shrink: 0; }
+.velo-detail-other > div { display: flex; align-items: center; gap: 36px; border-top: 1px solid #e3e9ef; padding-block: 24px; }
+.velo-detail-other p { color: var(--color-copy); font-size: 12px; margin-right: auto; }
+.velo-detail-other a { color: var(--color-brand); display: inline-flex; gap: 24px; align-items: center; font-size: 13px; min-height: 32px; }
+.velo-detail a:focus-visible { outline: 2px solid #0a6cd8; outline-offset: 5px; }
+@media (max-width: 900px) {
+  .velo-detail-hero { padding-top: 124px; }
+  .velo-detail-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .velo-detail-intro { max-width: 620px; }
+  .velo-detail-intro > p:last-of-type { max-width: 540px; }
+  .velo-detail-hero-grid > .product-dashboard-preview { width: 100%; max-width: 660px; }
+  .velo-detail-content-grid { grid-template-columns: 1fr; gap: 40px; }
+  .product-detail-workflow-section .velo-detail-content-grid { grid-template-columns: 1fr; gap: 32px; }
+  .velo-detail-section-intro > p { max-width: 540px; }
+  .velo-detail-section { padding: 60px 0; }
+}
+@media (max-width: 600px) {
+  .velo-detail-hero-grid { padding-top: 28px; padding-bottom: 32px; }
+  .velo-detail h1 { font-size: 42px; }
+  .velo-detail-workflow > li { gap: 14px; }
+  .velo-detail-workflow { grid-template-columns: 1fr; gap: 20px; }
+  .velo-detail-workflow > li:nth-child(2) { padding-top: 20px; border-top: 1px solid #e3e9ef; }
+  .velo-detail-contact { padding: 56px 0; }
+  .velo-detail-contact > div { align-items: flex-start; flex-direction: column; gap: 24px; }
+  .velo-detail-other > div { gap: 20px; flex-wrap: wrap; }
+  .velo-detail-other p { flex-basis: 100%; }
+}
+
+.product-detail-name { font-family: var(--font-display); font-size: 32px; font-weight: 600; letter-spacing: -.045em; line-height: 1.1; }

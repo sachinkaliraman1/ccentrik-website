@@ -1,0 +1,8 @@
+Tool: built-in image_gen
+Assets: public/img/products/crm-dashboard-generated.png and public/img/products/itsm-dashboard-generated.png
+
+Shared prompt brief: Premium high-resolution flat front-facing landscape 16:10 product dashboard. White interface, navy typography, blue accents, thin gray separators, restrained small radii, clear readable sans-serif. No device, perspective, decorative mockup frame, glow, glassmorphism, huge rounded cards, watermark or marketing slogans. Believable sample data and hierarchy readable at compact website preview size.
+
+Sales CRM: Navigation Overview, Leads, Deals, Contacts, Reports. Sales overview metrics: Active leads 124, Open deals 38, Pipeline value Rs42.8L, Won this month 12. Sales pipeline columns New lead, Qualified, Proposal, Won with deal cards, company names, contacts, values and activities. Revenue trend chart, recent activities and upcoming follow-ups.
+
+ITSM: Navigation Overview, Tickets, Knowledge base, Changes, Reports. Service overview metrics Open tickets 42, In progress 18, Due today 8, Resolved 126. Ticket queue with identifiers, requests, priorities, assignees and status. VPN issue, email access, laptop setup, password reset. SLA overview with 94 percent on-time, team workload and resolution trend.

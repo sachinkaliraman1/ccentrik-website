@@ -1,0 +1,25 @@
+.products-banner { padding: 152px 0 64px; background: linear-gradient(115deg, #f3f7fc 0%, #e8f1fc 55%, #dcecff 100%); }
+.products-banner-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 4.5vw, 72px); align-items: center; }
+.products-banner-copy { min-width: 0; padding-block: 20px; }
+.products-banner-label { margin-bottom: 28px; color: var(--color-heading); font-family: var(--font-inter), Arial, sans-serif; font-size: 17px; font-weight: 600; letter-spacing: -.025em; }
+.products-banner-copy h1 { margin: 0; color: var(--color-heading); font-family: var(--font-inter), Arial, sans-serif; font-size: clamp(38px, 4vw, 60px); font-weight: 750; line-height: 1.03; letter-spacing: -.045em; }
+.products-banner-description { max-width: 460px; margin-top: 28px; color: var(--color-copy); font-size: clamp(16px, 1.25vw, 18px); line-height: 1.5; }
+.products-banner-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; margin-top: 30px; }
+.products-banner-actions .button-primary { min-height: 44px; padding: 11px 24px; border-radius: 7px; box-shadow: none; font-size: 15px; font-weight: 700; }
+.products-banner-text-link { padding-block: 10px; color: var(--color-heading); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+.products-banner-visual { min-width: 0; overflow: hidden; border-radius: 12px; aspect-ratio: 16 / 9; background: #332761; }
+.products-banner-visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#product-range { scroll-margin-top: 100px; }
+@media (max-width: 900px) {
+  .products-banner { padding: 132px 0 40px; }
+  .products-banner-grid { grid-template-columns: 1fr; gap: 32px; }
+  .products-banner-copy { padding: 0; max-width: 640px; }
+  .products-banner-copy h1 { font-size: clamp(40px, 7vw, 58px); }
+  .products-banner-description { max-width: 580px; }
+  .products-banner-label { margin-bottom: 22px; }
+}
+@media (max-width: 560px) {
+  .products-banner { padding-top: 124px; }
+  .products-banner-copy h1 { font-size: clamp(34px, 9vw, 46px); }
+  .products-banner-description { margin-top: 22px; }
+}

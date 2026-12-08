@@ -1,0 +1,18 @@
+.velo-campaign-heading { display: flex; align-items: center; gap: 32px; margin-bottom: 32px; }
+.velo-campaign-heading > p { color: var(--color-copy); font-size: 15px; line-height: 1.7; }
+.velo-campaign-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.velo-campaign-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border-radius: 20px; background: #edf5ff; }
+.velo-campaign-copy { position: relative; z-index: 1; padding: clamp(28px, 3.5vw, 48px) clamp(28px, 3.5vw, 48px) 0; }
+.velo-campaign-label { margin-bottom: 16px; font-size: 12px; font-weight: 600; color: var(--color-copy); }
+.velo-campaign-copy h3 { color: var(--color-heading); font-family: var(--font-display); font-size: clamp(28px, 3vw, 40px); font-weight: 650; letter-spacing: -.045em; line-height: 1.2; }
+.velo-campaign-copy > p:last-of-type { max-width: 370px; margin-top: 18px; color: var(--color-copy); font-size: 14px; line-height: 1.8; }
+.velo-campaign-copy > a { margin-top: 24px; min-height: 44px; }
+.velo-campaign-art { display: block; width: 100%; height: auto; margin-top: auto; padding-top: 20px; mix-blend-mode: multiply; }
+.velo-campaign-onboarding { background: #edf8fa; }
+.velo-campaign-card a:focus-visible { outline: 2px solid #0a6cd8; outline-offset: 5px; }
+@media (max-width: 700px) {
+  .velo-campaign-heading { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .velo-campaign-grid { grid-template-columns: 1fr; gap: 20px; }
+  .velo-campaign-copy { padding: 30px 28px 0; }
+  .velo-campaign-copy h3 { font-size: 34px; }
+}

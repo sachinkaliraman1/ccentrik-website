@@ -1,0 +1,13 @@
+import ImageBanner from "@/components/ImageBanner";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageShell, PageHero, Section, CTA } from "@/components/PageShell";
+import { Editorial, Principles } from "@/components/InnerContent";
+export const metadata: Metadata = { title: "Our Team | Ccentrik", description: "The collaborative approach behind our SAP consulting and enterprise delivery." };
+export default function Page() {
+ return <PageShell><PageHero eyebrow="Our team" title="Different strengths. A shared commitment." text="Business consultants, developers and problem-solvers working together to make technology useful." img="/img/premium/people-collaboration.webp" imgAlt="Illustrative collaboration in a contemporary consulting workplace" actions={<Link href="/careers" className="button-primary">Build your career with us</Link>} />
+ <Section><Editorial image="/img/pages/architecture.webp" alt="Illustrative contemporary workplace architecture" title="Your team, extended."><p>A good consulting relationship feels like working with colleagues. We listen to the people closest to the problem, share our thinking and stay involved through the details.</p><p>Our work connects functional SAP knowledge with development, integration and ongoing support. That means fewer gaps between the business requirement and the system your team actually uses.</p></Editorial></Section>
+ <Section title="Room to ask. Space to grow." tint><Principles items={[["Learn together", "Share practical knowledge, ask questions early and turn each project into a chance to improve."],["Own the work", "Make commitments clear. Raise risks while there is time to act. Follow through on the details."],["Bring your perspective", "Different experiences help us see the whole problem and build solutions that work for more people."]]} /></Section>
+ <ImageBanner image="/img/premium/cloud-applications.webp" alt="Light-filled architectural corridor" title="Room for a fresh perspective." text="Build your expertise alongside people who bring different strengths to the same challenge." href="/careers" label="Explore careers" />
+ <Section title="Work that crosses disciplines."><Principles items={[["Functional consulting", "Translate finance, procurement, sales and operational needs into SAP processes."],["Engineering & integration", "Build with ABAP, Fiori and BTP, connecting enterprise systems and everyday workflows."],["Delivery & support", "Guide implementation, testing, adoption and the continuous improvement that follows go-live."]]} /></Section><CTA title="Bring your next challenge to our team." /></PageShell>;
+}

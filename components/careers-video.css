@@ -1,0 +1,18 @@
+.careers-video { position: relative; width: 100%; max-width: 540px; margin-inline: auto; }
+.site-page-hero.careers-hero { padding-top: 112px; }
+.careers-hero .site-page-hero-grid { padding-bottom: 24px; }
+.careers-hero .page-hero-end { padding-bottom: 20px; }
+/* The footage supplies the entrance. Moving its parent at the same time
+   makes the person's feet and silhouette drift against the page. */
+.careers-hero .site-page-visual.hero-enter { animation: none; opacity: 1; transform: none; }
+.careers-video-stage { position: relative; width: 100%; height: clamp(320px, calc(100svh - 200px), 480px); }
+.careers-video-source { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.careers-video-stage canvas { display: block; width: 100%; height: 100%; opacity: 0; filter: drop-shadow(3px 5px 4px rgba(24, 43, 63, .10)) drop-shadow(14px 15px 13px rgba(24, 43, 63, .16)); }
+.careers-video-stage canvas.is-ready { opacity: 1; }
+.careers-video-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 24px; }
+@media (max-width: 900px) {
+  .site-page-hero.careers-hero { padding-top: 124px; }
+  .careers-hero .site-page-hero-grid { gap: 20px; }
+  .careers-video { max-width: 420px; }
+  .careers-video-stage { height: 340px; }
+}

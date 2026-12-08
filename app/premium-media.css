@@ -1,0 +1,65 @@
+/* Photography carries the colour; typography and controls stay quiet. */
+.photo-rail { background: #f3f7fc; }
+.photo-rail.photo-rail-dark { background: #0b1b33; }
+.photo-rail .rail-track { padding-left: max(24px, calc((100vw - 1280px) / 2)); padding-right: max(24px, calc((100vw - 1280px) / 2)); }
+.photo-rail .photo-card { position: relative; display: block; width: clamp(300px, 29vw, 430px); height: clamp(300px, calc(100svh - 285px), 550px); padding: 0; overflow: hidden; border-radius: 12px; background: #102c4c; color: #fff; }
+.photo-card > .photo-card-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.photo-card:hover > .photo-card-image { transform: scale(1.035); }
+.photo-card-shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 38%, #071b3399 100%); }
+.photo-card-caption { position: absolute; inset: auto 20px 20px; padding: 21px 22px; border-radius: 8px; background: #fff; color: var(--color-heading); display: flex; align-items: center; justify-content: space-between; gap: 15px; min-height: 76px; }
+.photo-card-caption h3 { font-family: var(--font-display); font-size: clamp(16px, 1.3vw, 20px); line-height: 1.35; font-weight: 650; letter-spacing: -.025em; }
+.photo-card-caption > span { font-size: 28px; font-weight: 300; line-height: 1; color: #345474; }
+.photo-card:focus-visible { outline: 3px solid #0A6CD8; outline-offset: 4px; }
+.photo-rail-controls { display: flex; gap: 24px; align-items: center; padding-block: 8px 24px; }
+.photo-rail-buttons { display: flex; gap: 8px; }
+.photo-rail-buttons button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid #0b1b3333; border-radius: 8px; color: var(--color-heading); background: transparent; cursor: pointer; font-size: 27px; line-height: 1; }
+.photo-rail-buttons button:hover:enabled { background: #e8f1fc; }
+.photo-rail-buttons button:disabled { opacity: .3; cursor: default; }
+.photo-rail-line { flex: 1; height: 2px; background: #0b1b3326; overflow: hidden; }
+.photo-rail-line span { display: block; height: 100%; background: #0A6CD8; transform-origin: left; }
+.photo-rail-dark .photo-rail-buttons button { color: #fff; border-color: #ffffff55; }
+.photo-rail-dark .photo-rail-buttons button:hover:enabled { background: #ffffff20; }
+.photo-rail-dark .photo-rail-line { background: #ffffff40; }
+.photo-rail-dark .photo-rail-line span { background: #8cc6ff; }
+.image-banner { position: relative; isolation: isolate; overflow: hidden; min-height: 440px; display: flex; align-items: center; background: #0b1b33; color: #fff; }
+.image-banner > .image-banner-photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.image-banner-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #041b33ed, #041b339c 48%, #041b3310); }
+.image-banner-content { padding-block: 76px; }
+.image-banner-content h2 { max-width: 670px; font-size: clamp(32px, 4vw, 56px); font-weight: 700; line-height: 1.16; text-wrap: balance; }
+.image-banner-content p { max-width: 480px; margin-top: 22px; color: #edf5fd; font-size: 17px; line-height: 1.8; }
+.image-banner-link { display: inline-flex; align-items: center; gap: 34px; margin-top: 30px; padding: 14px 22px; background: #fff; color: var(--color-heading); border-radius: 6px; font-weight: 600; font-size: 14px; }
+.image-banner-link:hover { background: #e8f1fc; }
+.site-cta.photo-cta { isolation: isolate; min-height: 330px; display: flex; align-items: center; background: #0b1b33; }
+.site-cta.photo-cta::before { display: none; }
+.photo-cta > .photo-cta-image { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+.photo-cta::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #041b33f2, #041b33c9 55%, #041b3355); }
+.photo-cta .section-eyebrow { color: #e8edf3; }
+.company-overview .company-overview-photo { width: 100%; height: 190px; object-fit: cover; border-radius: 9px; margin-bottom: 25px; }
+.company-overview .company-overview-grid { gap: 28px; }
+.service-directory-item .service-directory-photo { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 24px; }
+.photo-service-directory { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
+.photo-service-directory .service-directory-item { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 16px 16px 24px; border: 0; border-radius: 12px; transition: background-color .2s ease; }
+.photo-service-directory .service-directory-item:is(:hover, :focus-visible) { background: var(--color-brand-soft); }
+.photo-service-directory .service-directory-item:is(:hover, :focus-visible) h3 { color: var(--color-brand); }
+.photo-service-directory .service-directory-item h3 { font-size: 23px; line-height: 1.35; }
+.photo-service-directory .service-directory-item p { margin-top: 14px; }
+.photo-service-directory .service-directory-item > span { margin-top: auto; padding-top: 18px; align-self: flex-end; }
+@media (max-width: 960px) { .photo-service-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px), (max-height: 639px), (prefers-reduced-motion: reduce) {
+  .photo-rail .rail-track { padding-inline: 24px; }
+  .photo-rail .photo-card { width: min(82vw, 390px); height: 440px; min-height: 0; }
+  .photo-rail .photo-card > .photo-card-caption { display: flex; margin-top: 0; }
+  .photo-rail .photo-card > .photo-card-shade { display: block; }
+  .photo-rail .rail-item { flex-shrink: 0; }
+  .photo-rail-controls { padding-top: 0; }
+}
+@media (max-width: 600px) {
+  .photo-service-directory { grid-template-columns: 1fr; }
+  .image-banner { min-height: 460px; }
+  .image-banner-shade { background: linear-gradient(90deg, #041b33e8, #041b3380); }
+  .image-banner-content { padding-block: 60px; }
+  .image-banner-content p { font-size: 15px; }
+  .photo-card-caption { inset-inline: 16px; bottom: 16px; padding: 18px; }
+  .company-overview .company-overview-photo { height: 240px; }
+}
+@media (prefers-reduced-motion: reduce) { .photo-card > .photo-card-image { transition: none; } }
